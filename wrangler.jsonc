@@ -9,6 +9,8 @@
   // reachable and give Workers Builds its PR preview URLs.
   "workers_dev": true,
   "preview_urls": true,
+  // Enables Workers Builds PR previews (wrangler preview); empty is enough
+  "previews": {},
   // Static site: no Worker script, only the built files
   "assets": {
     "directory": "./dist",
