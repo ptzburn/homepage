@@ -2,6 +2,9 @@
   "$schema": "./node_modules/wrangler/config-schema.json",
   "name": "portfolio",
   "compatibility_date": "2026-12-17",
+  // Deploy creates the DNS record and certificate; the hostname must have no
+  // other record on the zone. The workers.dev URL stays on.
+  "routes": [{ "pattern": "hokkanen.io", "custom_domain": true }],
   // Static site: no Worker script, only the built files
   "assets": {
     "directory": "./dist",
