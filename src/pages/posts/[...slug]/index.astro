@@ -1,4 +1,5 @@
 ---
+import { Image } from "astro:assets";
 import { type CollectionEntry, getCollection, render } from "astro:content";
 import PostLayout from "@/layouts/PostLayout.astro";
 import Header from "@/components/Header.astro";
@@ -67,6 +68,7 @@ const {
   title,
   description,
   ogImage: initOgImage,
+  heroImage,
   canonicalURL,
   pubDatetime,
   modDatetime,
@@ -148,6 +150,17 @@ const ogImage = ogImageUrl
           "prose-pre:bg-(--shiki-light-bg) dark:prose-pre:bg-(--shiki-dark-bg)",
         ]}
       >
+        {
+          heroImage && (
+            <Image
+              src={heroImage}
+              alt=""
+              layout="constrained"
+              priority
+              class="mt-0 max-h-120 w-auto"
+            />
+          )
+        }
         <Content />
       </article>
     </div>

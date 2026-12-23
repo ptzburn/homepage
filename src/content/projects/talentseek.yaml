@@ -1,0 +1,10 @@
+name: TalentSeek
+year: "2025–2026"
+order: 1
+blurb: >-
+  A recruiting platform connecting companies with pre-vetted students from
+  Finland's leading universities. Describe a role in plain language and a
+  conversational AI matches it against embedded candidate profiles. I build and
+  run it as CTO; the source is closed.
+live: https://talentseek.fi
+shot: ../../assets/images/projects/talentseek.png

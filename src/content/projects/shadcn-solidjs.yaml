@@ -1,0 +1,14 @@
+name: shadcn-solidjs
+year: "2026"
+order: 2
+blurb: >-
+  An unofficial, community-led SolidJS port of shadcn/ui. Fifty-seven accessible
+  components you copy into your project and own outright, across eight styles and
+  five icon libraries, served by a CLI that stays wire-compatible with shadcn's
+  own registry format.
+stack:
+  - Solid 2.0
+  - Deno
+source: https://github.com/ptzburn/shadcn-solidjs
+live: https://shadcn-solidjs.com
+shot: ../../assets/images/projects/shadcn-solidjs.png

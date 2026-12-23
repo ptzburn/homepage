@@ -4,6 +4,7 @@ export interface UIStrings {
     posts: string;
     tags: string;
     about: string;
+    projects: string;
     archives: string;
     search: string;
   };
@@ -46,6 +47,11 @@ export interface UIStrings {
 
     postsTitle: string;
     postsDesc: string;
+
+    projectsTitle: string;
+    projectsDesc: string;
+    projectSource: string;
+    projectLive: string;
 
     archivesTitle: string;
     archivesDesc: string;
