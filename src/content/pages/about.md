@@ -3,7 +3,7 @@ title: "About"
 description: "Web developer and CTO at TalentSeek."
 ---
 
-![Milan Hokkanen](../../assets/images/my-photo-2.jpg)
+![Milan Hokkanen](../../assets/images/milan.jpg)
 
 I'm a web developer who loves using modern stack whenever possible. Currently,
 my typical stack includes SolidJS/Preact and Deno/Node. I started to dive deep
