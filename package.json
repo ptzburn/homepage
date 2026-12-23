@@ -1,5 +1,5 @@
 {
-  "name": "astro-paper-v6",
+  "name": "portfolio",
   "type": "module",
   "version": "7.2.1",
   "engines": {
@@ -9,6 +9,8 @@
     "dev": "astro dev",
     "build": "astro check && astro build && pagefind --site dist && node copy-pagefind.mjs",
     "preview": "astro preview",
+    "preview:cf": "pnpm run build && wrangler dev",
+    "deploy": "pnpm run build && wrangler deploy",
     "sync": "astro sync",
     "astro": "astro",
     "format:check": "prettier --check .",
@@ -45,6 +47,7 @@
     "prettier": "3.10.1",
     "prettier-plugin-astro": "0.14.1",
     "prettier-plugin-tailwindcss": "^0.8.1",
-    "typescript": "^6.0.3"
+    "typescript": "^6.0.3",
+    "wrangler": "^4.176.2"
   }
 }

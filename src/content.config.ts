@@ -17,6 +17,8 @@ const posts = defineCollection({
       draft: z.boolean().optional(),
       tags: z.array(z.string()).default(["others"]),
       ogImage: image().or(z.string()).optional(),
+      /** Shown at the top of the post. */
+      heroImage: image().optional(),
       description: z.string(),
       canonicalURL: z.string().optional(),
       hideEditPost: z.boolean().optional(),
@@ -39,4 +41,20 @@ const pages = defineCollection({
   }),
 });
 
-export const collections = { posts, pages };
+const projects = defineCollection({
+  loader: glob({ pattern: "**/[^_]*.yaml", base: "./src/content/projects" }),
+  schema: ({ image }) =>
+    z.object({
+      name: z.string(),
+      year: z.string(),
+      blurb: z.string(),
+      stack: z.array(z.string()).optional(),
+      source: z.url().optional(),
+      live: z.url().optional(),
+      shot: image().optional(),
+      /** Position on the projects page, lowest first. */
+      order: z.number(),
+    }),
+});
+
+export const collections = { posts, pages, projects };
