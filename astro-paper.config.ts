@@ -2,8 +2,7 @@ import { defineAstroPaperConfig } from "./src/types/config";
 
 export default defineAstroPaperConfig({
   site: {
-    // TODO: replace once the domain is decided
-    url: "https://portfolio.ptzburn.workers.dev/",
+    url: "https://hokkanen.io/",
     title: "Milan Hokkanen",
     description: "Web developer and CTO at TalentSeek.",
     author: "Milan Hokkanen",

@@ -1,6 +1,6 @@
 # portfolio
 
-Milan Hokkanen's personal website: a blog, an about page and a list of projects. It is a static [Astro](https://astro.build/) site, deployed to Cloudflare Workers static assets.
+Milan Hokkanen's personal website: a blog, an about page and a list of projects. It lives at https://hokkanen.io. It is a static [Astro](https://astro.build/) site, deployed to Cloudflare Workers static assets.
 
 ## Commands
 
