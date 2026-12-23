@@ -45,6 +45,11 @@ interface FeaturesConfig {
   dynamicOgImage?: boolean;
   /** Show the /archives page and link it in nav. Defaults to true. */
   showArchives?: boolean;
+  /**
+   * Link the /tags page in nav. The tag pages and the tags on posts stay
+   * available either way. Defaults to true.
+   */
+  showTags?: boolean;
   /** Show back button on post detail pages. Defaults to true. */
   showBackButton?: boolean;
   /** "Edit page" link shown on post detail pages. */
