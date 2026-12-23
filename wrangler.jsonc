@@ -3,8 +3,12 @@
   "name": "portfolio",
   "compatibility_date": "2026-12-17",
   // Deploy creates the DNS record and certificate; the hostname must have no
-  // other record on the zone. The workers.dev URL stays on.
+  // other record on the zone.
   "routes": [{ "pattern": "hokkanen.io", "custom_domain": true }],
+  // With routes set, both of these default to off. Keep the workers.dev URL
+  // reachable and give Workers Builds its PR preview URLs.
+  "workers_dev": true,
+  "preview_urls": true,
   // Static site: no Worker script, only the built files
   "assets": {
     "directory": "./dist",
