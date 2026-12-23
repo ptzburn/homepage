@@ -47,15 +47,6 @@
       @apply border-border mx-auto border;
     }
 
-    /* Images written next to each other: side by side, stacked on mobile */
-    p:has(> img + img) {
-      @apply flex flex-col items-center gap-4 sm:flex-row sm:items-start sm:justify-center;
-
-      img {
-        @apply m-0 min-w-0;
-      }
-    }
-
     img[role="button"] {
       @apply cursor-zoom-in;
 
