@@ -20,6 +20,7 @@ import {
   inlineTocDeprecation,
   rehypeInlineToc,
 } from "./src/utils/rehypeInlineToc";
+import { securityHeaders } from "./src/integrations/securityHeaders";
 import { tailscaleDevUrl } from "./src/integrations/tailscaleDevUrl";
 import config from "./astro-paper.config";
 
@@ -33,6 +34,7 @@ export default defineConfig({
     }),
     inlineTocDeprecation(),
     tailscaleDevUrl(),
+    securityHeaders(),
   ],
   i18n: {
     locales: ["en"],
@@ -67,6 +69,11 @@ export default defineConfig({
   },
   vite: {
     plugins: [tailwindcss()],
+    build: {
+      // Keep small scripts as files. For inlined modules, ClientRouter adds a
+      // `data:` script, which the Content-Security-Policy blocks.
+      assetsInlineLimit: file => (file.endsWith(".js") ? false : undefined),
+    },
   },
   fonts: [
     {
