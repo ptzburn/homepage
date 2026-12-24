@@ -8,7 +8,8 @@ description: "Web developer and CTO at TalentSeek."
 I'm a web developer who loves using modern stack whenever possible. Currently,
 my typical stack includes SolidJS and Node. I started to dive deep into web
 development in 2024. I work as a CTO at [TalentSeek](https://talentseek.fi).
-Outside of my official work, I maintain some open-source projects I initiated,
+Outside of my official work, I maintain some
+[open-source projects](https://github.com/ptzburn) I initiated,
 as well as constantly work on new ones to expand my knowledge.
 
 Links: [GitHub](https://github.com/ptzburn) //

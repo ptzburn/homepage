@@ -6,6 +6,7 @@ import sharp from "sharp";
 import { getFontPathByWeight } from "@/utils/getFontPathByWeight";
 import { getPostSlug } from "@/utils/getPostPaths";
 import { postFilter } from "@/utils/postFilter";
+import { ogColors } from "@/utils/ogColors";
 import config from "@/config";
 
 export async function getStaticPaths() {
@@ -51,7 +52,8 @@ export const GET: APIRoute = async ({ props, url }) => {
       type: "div",
       props: {
         style: {
-          background: "#fefbfb",
+          background: ogColors.background,
+          color: ogColors.foreground,
           width: "100%",
           height: "100%",
           display: "flex",
@@ -67,8 +69,8 @@ export const GET: APIRoute = async ({ props, url }) => {
                 top: "-1px",
                 right: "-1px",
                 boxSizing: "border-box",
-                border: "4px solid #000",
-                background: "#ecebeb",
+                border: `4px solid ${ogColors.accent}`,
+                background: ogColors.shadow,
                 opacity: "0.9",
                 borderRadius: "4px",
                 display: "flex",
@@ -85,8 +87,8 @@ export const GET: APIRoute = async ({ props, url }) => {
               style: {
                 position: "relative",
                 boxSizing: "border-box",
-                border: "4px solid #000",
-                background: "#fefbfb",
+                border: `4px solid ${ogColors.accent}`,
+                background: ogColors.background,
                 borderRadius: "4px",
                 display: "flex",
                 justifyContent: "center",
@@ -151,7 +153,11 @@ export const GET: APIRoute = async ({ props, url }) => {
                           {
                             type: "span",
                             props: {
-                              style: { overflow: "hidden", fontWeight: "bold" },
+                              style: {
+                                overflow: "hidden",
+                                fontWeight: "bold",
+                                color: ogColors.accent,
+                              },
                               children: config.site.title,
                             },
                           },
