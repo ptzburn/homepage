@@ -22,7 +22,7 @@ import {
 } from "./src/utils/rehypeInlineToc";
 import { securityHeaders } from "./src/integrations/securityHeaders";
 import { tailscaleDevUrl } from "./src/integrations/tailscaleDevUrl";
-import config from "./astro-paper.config";
+import config from "./site.config";
 
 export default defineConfig({
   site: config.site.url,

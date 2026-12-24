@@ -1,7 +1,7 @@
 {
   "name": "homepage",
   "type": "module",
-  "version": "7.2.1",
+  "version": "1.0.0",
   "packageManager": "pnpm@12.30.1",
   "engines": {
     "node": ">=26"
