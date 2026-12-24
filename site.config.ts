@@ -1,6 +1,6 @@
-import { defineAstroPaperConfig } from "./src/types/config";
+import { defineUserConfig } from "./src/types/config";
 
-export default defineAstroPaperConfig({
+export default defineUserConfig({
   site: {
     url: "https://hokkanen.io/",
     title: "Milan Hokkanen",
