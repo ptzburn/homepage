@@ -54,30 +54,36 @@ const homePath = getRelativeLocaleUrl(locale, "");
       <p>
         I'm a web developer who loves using modern stack whenever possible. I
         work as a CTO at{" "}
-        <LinkButton
+        <a
           class="underline decoration-dashed underline-offset-4 hover:text-accent"
           href="https://talentseek.fi"
         >
           TalentSeek
-        </LinkButton>
-        . Outside of my official work, I maintain some open-source projects I
-        initiated.
+        </a>
+        . Outside of my official work, I maintain some{" "}
+        <a
+          class="underline decoration-dashed underline-offset-4 hover:text-accent"
+          href="https://github.com/ptzburn"
+        >
+          open-source projects
+        </a>{" "}
+        I initiated.
       </p>
       <p class="mt-2">
         Read more{" "}
-        <LinkButton
+        <a
           class="underline decoration-dashed underline-offset-4 hover:text-accent"
           href={getRelativeLocaleUrl(locale, "about")}
         >
           about me
-        </LinkButton>{" "}
+        </a>{" "}
         or see my{" "}
-        <LinkButton
+        <a
           class="underline decoration-dashed underline-offset-4 hover:text-accent"
           href={getRelativeLocaleUrl(locale, "projects")}
         >
           projects
-        </LinkButton>
+        </a>
         .
       </p>
       {socials.length > 0 && (

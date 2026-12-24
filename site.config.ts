@@ -28,6 +28,7 @@ export default defineUserConfig({
   socials: [
     { name: "github", url: "https://github.com/ptzburn" },
     { name: "linkedin", url: "https://www.linkedin.com/in/milan-hokkanen" },
+    { name: "mail", url: "mailto:milan@hokkanen.io" },
   ],
   shareLinks: [],
 });
