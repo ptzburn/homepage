@@ -20,6 +20,7 @@ import {
   inlineTocDeprecation,
   rehypeInlineToc,
 } from "./src/utils/rehypeInlineToc";
+import { tailscaleDevUrl } from "./src/integrations/tailscaleDevUrl";
 import config from "./astro-paper.config";
 
 export default defineConfig({
@@ -31,6 +32,7 @@ export default defineConfig({
         config.features?.showArchives !== false || !/\/archives\/?$/.test(page),
     }),
     inlineTocDeprecation(),
+    tailscaleDevUrl(),
   ],
   i18n: {
     locales: ["en"],
