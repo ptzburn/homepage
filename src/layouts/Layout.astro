@@ -112,7 +112,10 @@ const rssHref = getAssetPath("rss.xml");
     <CustomHead {title} {description} />
   </head>
   <body class="flex min-h-svh flex-col bg-background font-app text-foreground selection:bg-accent/75 selection:text-accent-foreground">
+    {/* Stops the CDN from rewriting mailto links, which page transitions break. */}
+    <!--email_off-->
     <slot />
+    <!--/email_off-->
     <script>
       import "@/scripts/theme";
     </script>

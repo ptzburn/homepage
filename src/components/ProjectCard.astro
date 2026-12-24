@@ -4,9 +4,12 @@ import type { CollectionEntry } from "astro:content";
 import { useTranslations } from "@/i18n";
 import LinkButton from "./LinkButton.astro";
 
-type Props = CollectionEntry<"projects">["data"];
+type Props = CollectionEntry<"projects">["data"] & {
+  /** The card fills the page width instead of half of it. */
+  wide?: boolean;
+};
 
-const { name, year, blurb, stack = [], source, live, shot } = Astro.props;
+const { name, year, blurb, stack = [], source, live, shot, wide } = Astro.props;
 
 const t = useTranslations(Astro.currentLocale);
 
@@ -22,7 +25,7 @@ const links = [
       src={shot}
       alt={`Screenshot of ${name}`}
       layout="constrained"
-      sizes="(min-width: 640px) 360px, 100vw"
+      sizes={`(min-width: 640px) ${wide ? "736px" : "360px"}, 100vw`}
       class="w-full border-b border-border"
     />
   )}
