@@ -133,7 +133,7 @@ export const inlineTocDeprecation = () => ({
       const dir = fileURLToPath(new URL(POSTS_DIR, config.root));
       let files;
       try {
-        files = readdirSync(dir, { recursive: true });
+        files = readdirSync(dir, { encoding: "utf8", recursive: true });
       } catch {
         return;
       }
