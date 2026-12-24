@@ -16,47 +16,41 @@ const links = [
 ].filter(({ href }) => href);
 ---
 
-<li class="border-border flex flex-col overflow-hidden rounded border">
-  {
-    shot && (
-      <Image
-        src={shot}
-        alt={`Screenshot of ${name}`}
-        layout="constrained"
-        sizes="(min-width: 640px) 360px, 100vw"
-        class="border-border w-full border-b"
-      />
-    )
-  }
+<li class="flex flex-col overflow-hidden rounded border border-border">
+  {shot && (
+    <Image
+      src={shot}
+      alt={`Screenshot of ${name}`}
+      layout="constrained"
+      sizes="(min-width: 640px) 360px, 100vw"
+      class="w-full border-b border-border"
+    />
+  )}
   <div class="flex flex-1 flex-col gap-3 p-4">
     <div class="flex flex-wrap items-baseline justify-between gap-x-4">
-      <h2 class="text-accent text-lg font-medium">{name}</h2>
-      <span class="text-muted-foreground text-sm">{year}</span>
+      <h2 class="text-lg font-medium text-accent">{name}</h2>
+      <span class="text-sm text-muted-foreground">{year}</span>
     </div>
     <p>{blurb}</p>
-    {
-      stack.length > 0 && (
-        <ul class="flex flex-wrap gap-2">
-          {stack.map(item => (
-            <li class="bg-muted/75 rounded px-2 py-0.5 text-sm">{item}</li>
-          ))}
-        </ul>
-      )
-    }
-    {
-      links.length > 0 && (
-        <div class="mt-auto flex gap-4">
-          {links.map(({ label, href }) => (
-            <LinkButton
-              href={href}
-              class="underline decoration-dashed underline-offset-4"
-              aria-label={`${label}: ${name}`}
-            >
-              {label}
-            </LinkButton>
-          ))}
-        </div>
-      )
-    }
+    {stack.length > 0 && (
+      <ul class="flex flex-wrap gap-2">
+        {stack.map(item => (
+          <li class="rounded bg-muted/75 px-2 py-0.5 text-sm">{item}</li>
+        ))}
+      </ul>
+    )}
+    {links.length > 0 && (
+      <div class="mt-auto flex gap-4">
+        {links.map(({ label, href }) => (
+          <LinkButton
+            href={href}
+            class="underline decoration-dashed underline-offset-4"
+            aria-label={`${label}: ${name}`}
+          >
+            {label}
+          </LinkButton>
+        ))}
+      </div>
+    )}
   </div>
 </li>
